@@ -394,9 +394,11 @@ Resultado final de la tabla: Muestra la tabla insertada en el editor con la prim
 
 Todos los enlaces abren nuevas ventanas.
 
-1. [TinyMCE 7 - Accessibility options](https://www.tiny.cloud/docs/tinymce/latest/accessibility/): La documentación oficial del editor sobre opciones de accesibilidad y arquitectura de la información.
-2. [Accesibilidad en Moodle (Documentación oficial)](https://docs.moodle.org/all/es/Accesibilidad): Respalda las prácticas recomendadas de la plataforma, como el límite sugerido de 125 caracteres para los textos alternativos de las imágenes.
-3. [MDN Web Docs. Formato WebVTT](https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API): La especificación estándar de Mozilla sobre cómo estructurar los archivos de texto .vtt para la creación de capítulos en reproductores de video web.
-4. [W3C WAI](https://www.w3.org/WAI/tutorials/tables/): Tablas con encabezados de datos: El estándar internacional (WCAG) que justifica por qué es obligatorio usar el marcado de encabezados para que los lectores de pantalla interpreten correctamente los datos de una infografía transformada a tabla.
-5. [NV Access (NVDA Screen Reader)](https://www.nvaccess.org/): El sitio oficial del lector de pantalla gratuito y de código abierto que estuviste utilizando para probar el salto de foco y la navegación semántica por encabezados[cite: 2].
-6. [Subtitle Edit](https://nikse.dk/SubtitleEdit/): El sitio de descarga de la herramienta de código abierto para generar la transcripción de videos en archivos .srt utilizando la IA de Whisper.
+<ol>
+<li><a href="https://www.tiny.cloud/docs/tinymce/latest/accessibility/" target="_blank">TinyMCE 8 - Accessibility options</a>: La documentación oficial del editor sobre opciones de accesibilidad y arquitectura de la información.</li>
+<li><a href="https://docs.moodle.org/all/es/Accesibilidad" target="_blank">Accesibilidad en Moodle (Documentación oficial)</a>: Respalda las prácticas recomendadas de la plataforma, como el límite sugerido de 125 caracteres para los textos alternativos de las imágenes.</li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API" target="_blank">MDN Web Docs. Formato WebVTT</a>: La especificación estándar de Mozilla sobre cómo estructurar los archivos de texto .vtt para la creación de capítulos en reproductores de video web.</li>
+<li><a href="https://www.w3.org/WAI/tutorials/tables/" target="_blank">W3C WAI, Tables</a>: Tablas con encabezados de datos: El estándar internacional (WCAG) que justifica por qué es obligatorio usar el marcado de encabezados para que los lectores de pantalla interpreten correctamente los datos de una infografía transformada a tabla.</li>
+<li><a href="https://www.nvaccess.org/" target="_blank">NV Access (NVDA Screen Reader)</a>: El sitio oficial del lector de pantalla gratuito y de código abierto que estuviste utilizando para probar el salto de foco y la navegación semántica por encabezados[cite: 2].</li>
+<li><a href="https://nikse.dk/subtitleedit" target="_blank">Subtitle Edit</a>: El sitio de descarga de la herramienta de código abierto para generar la transcripción de videos en archivos .srt utilizando la IA de Whisper.</li>
+</ol>
